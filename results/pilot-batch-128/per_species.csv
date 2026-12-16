@@ -1,0 +1,601 @@
+model,species,support,correct,predicted,recall,precision,f1,most_confused_with,confusion_count
+small_cnn,Black footed Albatross,30,2,44,0.066667,0.045455,0.054054,Rhinoceros Auklet,6
+small_cnn,Laysan Albatross,30,0,8,0.000000,0.000000,0.000000,Brandt Cormorant,4
+small_cnn,Sooty Albatross,28,1,15,0.035714,0.066667,0.046512,Red legged Kittiwake,3
+small_cnn,Groove billed Ani,30,2,20,0.066667,0.100000,0.080000,Acadian Flycatcher,3
+small_cnn,Crested Auklet,14,1,47,0.071429,0.021277,0.032787,Red legged Kittiwake,3
+small_cnn,Least Auklet,11,1,43,0.090909,0.023256,0.037037,Acadian Flycatcher,1
+small_cnn,Parakeet Auklet,23,3,35,0.130435,0.085714,0.103448,Crested Auklet,3
+small_cnn,Rhinoceros Auklet,18,2,70,0.111111,0.028571,0.045455,Pacific Loon,3
+small_cnn,Brewer Blackbird,29,3,95,0.103448,0.031579,0.048387,Common Raven,4
+small_cnn,Red winged Blackbird,30,3,40,0.100000,0.075000,0.085714,Barn Swallow,2
+small_cnn,Rusty Blackbird,30,0,7,0.000000,0.000000,0.000000,American Crow,2
+small_cnn,Yellow headed Blackbird,26,3,19,0.115385,0.157895,0.133333,Scott Oriole,3
+small_cnn,Bobolink,30,8,50,0.266667,0.160000,0.200000,Indigo Bunting,4
+small_cnn,Indigo Bunting,30,5,167,0.166667,0.029940,0.050761,Cerulean Warbler,4
+small_cnn,Lazuli Bunting,28,0,13,0.000000,0.000000,0.000000,Baird Sparrow,3
+small_cnn,Painted Bunting,28,3,30,0.107143,0.100000,0.103448,Anna Hummingbird,4
+small_cnn,Cardinal,27,2,19,0.074074,0.105263,0.086957,Vermilion Flycatcher,7
+small_cnn,Spotted Catbird,15,1,41,0.066667,0.024390,0.035714,Acadian Flycatcher,2
+small_cnn,Gray Catbird,29,4,65,0.137931,0.061538,0.085106,Acadian Flycatcher,4
+small_cnn,Yellow breasted Chat,29,0,3,0.000000,0.000000,0.000000,Canada Warbler,2
+small_cnn,Eastern Towhee,30,0,1,0.000000,0.000000,0.000000,Black throated Blue Warbler,2
+small_cnn,Chuck will Widow,25,4,38,0.160000,0.105263,0.126984,Geococcyx,3
+small_cnn,Brandt Cormorant,29,2,88,0.068966,0.022727,0.034188,Brewer Blackbird,4
+small_cnn,Red faced Cormorant,22,1,10,0.045455,0.100000,0.062500,American Three toed Woodpecker,3
+small_cnn,Pelagic Cormorant,30,0,31,0.000000,0.000000,0.000000,Brandt Cormorant,7
+small_cnn,Bronzed Cowbird,30,1,8,0.033333,0.125000,0.052632,Common Raven,3
+small_cnn,Shiny Cowbird,30,0,5,0.000000,0.000000,0.000000,Brewer Blackbird,4
+small_cnn,Brown Creeper,29,1,15,0.034483,0.066667,0.045455,Red cockaded Woodpecker,6
+small_cnn,American Crow,30,1,43,0.033333,0.023256,0.027397,Common Raven,7
+small_cnn,Fish Crow,30,1,29,0.033333,0.034483,0.033898,Common Raven,5
+small_cnn,Black billed Cuckoo,30,0,19,0.000000,0.000000,0.000000,Indigo Bunting,6
+small_cnn,Mangrove Cuckoo,23,3,28,0.130435,0.107143,0.117647,Indigo Bunting,2
+small_cnn,Yellow billed Cuckoo,29,5,39,0.172414,0.128205,0.147059,Warbling Vireo,4
+small_cnn,Gray crowned Rosy Finch,29,1,3,0.034483,0.333333,0.062500,Horned Lark,3
+small_cnn,Purple Finch,30,2,18,0.066667,0.111111,0.083333,Rufous Hummingbird,3
+small_cnn,Northern Flicker,30,0,7,0.000000,0.000000,0.000000,Red cockaded Woodpecker,4
+small_cnn,Acadian Flycatcher,29,4,69,0.137931,0.057971,0.081633,Black and white Warbler,3
+small_cnn,Great Crested Flycatcher,30,0,0,0.000000,,0.000000,Black and white Warbler,2
+small_cnn,Least Flycatcher,29,0,2,0.000000,0.000000,0.000000,Acadian Flycatcher,2
+small_cnn,Olive sided Flycatcher,30,5,34,0.166667,0.147059,0.156250,Brewer Blackbird,3
+small_cnn,Scissor tailed Flycatcher,30,0,13,0.000000,0.000000,0.000000,Common Tern,2
+small_cnn,Vermilion Flycatcher,30,4,47,0.133333,0.085106,0.103896,Green Violetear,7
+small_cnn,Yellow bellied Flycatcher,29,1,20,0.034483,0.050000,0.040816,Baird Sparrow,2
+small_cnn,Frigatebird,30,2,76,0.066667,0.026316,0.037736,Pomarine Jaeger,12
+small_cnn,Northern Fulmar,30,4,54,0.133333,0.074074,0.095238,Slaty backed Gull,4
+small_cnn,Gadwall,30,4,26,0.133333,0.153846,0.142857,Red breasted Merganser,8
+small_cnn,American Goldfinch,30,1,12,0.033333,0.083333,0.047619,Wilson Warbler,6
+small_cnn,European Goldfinch,30,0,18,0.000000,0.000000,0.000000,Black billed Cuckoo,3
+small_cnn,Boat tailed Grackle,30,0,5,0.000000,0.000000,0.000000,Bobolink,4
+small_cnn,Eared Grebe,30,1,6,0.033333,0.166667,0.055556,Red breasted Merganser,4
+small_cnn,Horned Grebe,30,5,28,0.166667,0.178571,0.172414,Brown Pelican,3
+small_cnn,Pied billed Grebe,30,2,13,0.066667,0.153846,0.093023,Hooded Merganser,4
+small_cnn,Western Grebe,30,1,11,0.033333,0.090909,0.048780,Red breasted Merganser,4
+small_cnn,Blue Grosbeak,30,0,17,0.000000,0.000000,0.000000,Indigo Bunting,7
+small_cnn,Evening Grosbeak,30,5,32,0.166667,0.156250,0.161290,Scott Oriole,4
+small_cnn,Pine Grosbeak,30,5,28,0.166667,0.178571,0.172414,American Three toed Woodpecker,2
+small_cnn,Rose breasted Grosbeak,30,3,8,0.100000,0.375000,0.157895,American Redstart,2
+small_cnn,Pigeon Guillemot,28,0,6,0.000000,0.000000,0.000000,Red breasted Merganser,6
+small_cnn,California Gull,30,0,25,0.000000,0.000000,0.000000,Caspian Tern,3
+small_cnn,Glaucous winged Gull,29,1,30,0.034483,0.033333,0.033898,Forsters Tern,3
+small_cnn,Heermann Gull,30,3,36,0.100000,0.083333,0.090909,American Crow,3
+small_cnn,Herring Gull,30,0,6,0.000000,0.000000,0.000000,Horned Puffin,3
+small_cnn,Ivory Gull,30,1,15,0.033333,0.066667,0.044444,Slaty backed Gull,6
+small_cnn,Ring billed Gull,30,0,3,0.000000,0.000000,0.000000,Forsters Tern,3
+small_cnn,Slaty backed Gull,20,1,66,0.050000,0.015152,0.023256,Heermann Gull,2
+small_cnn,Western Gull,30,1,22,0.033333,0.045455,0.038462,Brandt Cormorant,3
+small_cnn,Anna Hummingbird,30,1,57,0.033333,0.017544,0.022989,Rufous Hummingbird,3
+small_cnn,Ruby throated Hummingbird,30,0,49,0.000000,0.000000,0.000000,Rufous Hummingbird,6
+small_cnn,Rufous Hummingbird,30,3,51,0.100000,0.058824,0.074074,Green Violetear,4
+small_cnn,Green Violetear,30,3,121,0.100000,0.024793,0.039735,Indigo Bunting,7
+small_cnn,Long tailed Jaeger,30,0,6,0.000000,0.000000,0.000000,Pomarine Jaeger,7
+small_cnn,Pomarine Jaeger,30,3,76,0.100000,0.039474,0.056604,Brandt Cormorant,4
+small_cnn,Blue Jay,30,0,35,0.000000,0.000000,0.000000,Horned Puffin,4
+small_cnn,Florida Jay,30,0,7,0.000000,0.000000,0.000000,Indigo Bunting,4
+small_cnn,Green Jay,27,0,1,0.000000,0.000000,0.000000,American Three toed Woodpecker,2
+small_cnn,Dark eyed Junco,30,0,1,0.000000,0.000000,0.000000,Brewer Sparrow,2
+small_cnn,Tropical Kingbird,30,1,4,0.033333,0.250000,0.058824,Canada Warbler,3
+small_cnn,Gray Kingbird,29,0,4,0.000000,0.000000,0.000000,Bank Swallow,2
+small_cnn,Belted Kingfisher,30,0,1,0.000000,0.000000,0.000000,Indigo Bunting,5
+small_cnn,Green Kingfisher,30,0,3,0.000000,0.000000,0.000000,Acadian Flycatcher,4
+small_cnn,Pied Kingfisher,30,1,4,0.033333,0.250000,0.058824,Nighthawk,3
+small_cnn,Ringed Kingfisher,30,0,1,0.000000,0.000000,0.000000,Cerulean Warbler,2
+small_cnn,White breasted Kingfisher,30,0,11,0.000000,0.000000,0.000000,Green Violetear,3
+small_cnn,Red legged Kittiwake,22,1,57,0.045455,0.017544,0.025316,Horned Puffin,5
+small_cnn,Horned Lark,30,5,95,0.166667,0.052632,0.080000,Least Tern,6
+small_cnn,Pacific Loon,30,5,56,0.166667,0.089286,0.116279,Red breasted Merganser,5
+small_cnn,Mallard,30,0,8,0.000000,0.000000,0.000000,Hooded Merganser,8
+small_cnn,Western Meadowlark,30,2,9,0.066667,0.222222,0.102564,Baird Sparrow,3
+small_cnn,Hooded Merganser,30,16,74,0.533333,0.216216,0.307692,American Pipit,2
+small_cnn,Red breasted Merganser,30,11,83,0.366667,0.132530,0.194690,Rhinoceros Auklet,5
+small_cnn,Mockingbird,30,1,22,0.033333,0.045455,0.038462,Indigo Bunting,3
+small_cnn,Nighthawk,30,7,82,0.233333,0.085366,0.125000,Baird Sparrow,4
+small_cnn,Clark Nutcracker,30,1,37,0.033333,0.027027,0.029851,Horned Puffin,4
+small_cnn,White breasted Nuthatch,30,6,67,0.200000,0.089552,0.123711,Black and white Warbler,4
+small_cnn,Baltimore Oriole,30,8,28,0.266667,0.285714,0.275862,Green Violetear,3
+small_cnn,Hooded Oriole,30,2,12,0.066667,0.166667,0.095238,Wilson Warbler,5
+small_cnn,Orchard Oriole,29,1,8,0.034483,0.125000,0.054054,Scarlet Tanager,3
+small_cnn,Scott Oriole,30,7,70,0.233333,0.100000,0.140000,American Redstart,2
+small_cnn,Ovenbird,30,2,25,0.066667,0.080000,0.072727,Black and white Warbler,3
+small_cnn,Brown Pelican,30,3,39,0.100000,0.076923,0.086957,Brandt Cormorant,5
+small_cnn,White Pelican,20,3,31,0.150000,0.096774,0.117647,Hooded Merganser,4
+small_cnn,Western Wood Pewee,30,0,13,0.000000,0.000000,0.000000,Indigo Bunting,3
+small_cnn,Sayornis,30,0,3,0.000000,0.000000,0.000000,Baird Sparrow,4
+small_cnn,American Pipit,30,0,27,0.000000,0.000000,0.000000,Geococcyx,5
+small_cnn,Whip poor Will,18,0,17,0.000000,0.000000,0.000000,Nighthawk,3
+small_cnn,Horned Puffin,30,4,82,0.133333,0.048780,0.071429,Hooded Merganser,4
+small_cnn,Common Raven,30,7,101,0.233333,0.069307,0.106870,Brandt Cormorant,6
+small_cnn,White necked Raven,30,0,31,0.000000,0.000000,0.000000,Common Raven,7
+small_cnn,American Redstart,30,3,28,0.100000,0.107143,0.103448,Green Violetear,3
+small_cnn,Geococcyx,30,6,60,0.200000,0.100000,0.133333,Green tailed Towhee,3
+small_cnn,Loggerhead Shrike,30,0,7,0.000000,0.000000,0.000000,Bobolink,2
+small_cnn,Great Grey Shrike,30,2,9,0.066667,0.222222,0.102564,Pomarine Jaeger,3
+small_cnn,Baird Sparrow,20,10,72,0.500000,0.138889,0.217391,Green tailed Towhee,3
+small_cnn,Black throated Sparrow,30,0,5,0.000000,0.000000,0.000000,Black capped Vireo,4
+small_cnn,Brewer Sparrow,28,0,12,0.000000,0.000000,0.000000,Le Conte Sparrow,4
+small_cnn,Chipping Sparrow,30,0,0,0.000000,,0.000000,Black and white Warbler,5
+small_cnn,Clay colored Sparrow,29,1,31,0.034483,0.032258,0.033333,Henslow Sparrow,2
+small_cnn,House Sparrow,30,0,0,0.000000,,0.000000,Louisiana Waterthrush,3
+small_cnn,Field Sparrow,29,2,50,0.068966,0.040000,0.050633,White breasted Nuthatch,3
+small_cnn,Fox Sparrow,30,0,5,0.000000,0.000000,0.000000,Horned Lark,6
+small_cnn,Grasshopper Sparrow,30,1,21,0.033333,0.047619,0.039216,Baird Sparrow,3
+small_cnn,Harris Sparrow,30,2,30,0.066667,0.066667,0.066667,Green tailed Towhee,4
+small_cnn,Henslow Sparrow,30,8,39,0.266667,0.205128,0.231884,Le Conte Sparrow,5
+small_cnn,Le Conte Sparrow,29,5,93,0.172414,0.053763,0.081967,Bohemian Waxwing,3
+small_cnn,Lincoln Sparrow,29,0,2,0.000000,0.000000,0.000000,Sage Thrasher,3
+small_cnn,Nelson Sharp tailed Sparrow,30,0,10,0.000000,0.000000,0.000000,Le Conte Sparrow,5
+small_cnn,Savannah Sparrow,30,1,6,0.033333,0.166667,0.055556,Le Conte Sparrow,4
+small_cnn,Seaside Sparrow,30,8,17,0.266667,0.470588,0.340426,Le Conte Sparrow,3
+small_cnn,Song Sparrow,30,1,20,0.033333,0.050000,0.040000,Clay colored Sparrow,2
+small_cnn,Tree Sparrow,30,0,4,0.000000,0.000000,0.000000,Horned Lark,6
+small_cnn,Vesper Sparrow,30,0,4,0.000000,0.000000,0.000000,Sage Thrasher,5
+small_cnn,White crowned Sparrow,30,0,4,0.000000,0.000000,0.000000,Clark Nutcracker,3
+small_cnn,White throated Sparrow,30,0,1,0.000000,0.000000,0.000000,Harris Sparrow,3
+small_cnn,Cape Glossy Starling,30,3,25,0.100000,0.120000,0.109091,Bobolink,3
+small_cnn,Bank Swallow,30,4,24,0.133333,0.166667,0.148148,Heermann Gull,3
+small_cnn,Barn Swallow,30,6,42,0.200000,0.142857,0.166667,Brewer Blackbird,2
+small_cnn,Cliff Swallow,30,0,11,0.000000,0.000000,0.000000,Clark Nutcracker,3
+small_cnn,Tree Swallow,30,3,91,0.100000,0.032967,0.049587,Indigo Bunting,5
+small_cnn,Scarlet Tanager,30,16,57,0.533333,0.280702,0.367816,Cardinal,3
+small_cnn,Summer Tanager,29,7,24,0.241379,0.291667,0.264151,Scarlet Tanager,8
+small_cnn,Artic Tern,29,0,22,0.000000,0.000000,0.000000,Tree Swallow,3
+small_cnn,Black Tern,30,1,15,0.033333,0.066667,0.044444,Common Tern,3
+small_cnn,Caspian Tern,30,4,43,0.133333,0.093023,0.109589,Common Tern,4
+small_cnn,Common Tern,30,3,50,0.100000,0.060000,0.075000,California Gull,3
+small_cnn,Elegant Tern,30,0,18,0.000000,0.000000,0.000000,Common Tern,6
+small_cnn,Forsters Tern,30,0,23,0.000000,0.000000,0.000000,Least Tern,6
+small_cnn,Least Tern,30,5,55,0.166667,0.090909,0.117647,Artic Tern,3
+small_cnn,Green tailed Towhee,30,0,66,0.000000,0.000000,0.000000,Geococcyx,4
+small_cnn,Brown Thrasher,29,1,20,0.034483,0.050000,0.040816,Chuck will Widow,4
+small_cnn,Sage Thrasher,30,8,57,0.266667,0.140351,0.183908,Nighthawk,3
+small_cnn,Black capped Vireo,21,1,63,0.047619,0.015873,0.023810,Black and white Warbler,2
+small_cnn,Blue headed Vireo,30,0,23,0.000000,0.000000,0.000000,Black capped Vireo,2
+small_cnn,Philadelphia Vireo,29,0,14,0.000000,0.000000,0.000000,Cerulean Warbler,3
+small_cnn,Red eyed Vireo,30,2,32,0.066667,0.062500,0.064516,Cerulean Warbler,4
+small_cnn,Warbling Vireo,30,0,43,0.000000,0.000000,0.000000,Yellow throated Vireo,5
+small_cnn,White eyed Vireo,30,0,9,0.000000,0.000000,0.000000,Indigo Bunting,4
+small_cnn,Yellow throated Vireo,29,1,29,0.034483,0.034483,0.034483,Black capped Vireo,3
+small_cnn,Bay breasted Warbler,30,1,8,0.033333,0.125000,0.052632,Cerulean Warbler,7
+small_cnn,Black and white Warbler,30,6,61,0.200000,0.098361,0.131868,Indigo Bunting,4
+small_cnn,Black throated Blue Warbler,29,1,29,0.034483,0.034483,0.034483,Gray Catbird,3
+small_cnn,Blue winged Warbler,30,0,3,0.000000,0.000000,0.000000,Green Violetear,3
+small_cnn,Canada Warbler,30,3,79,0.100000,0.037975,0.055046,Green Violetear,3
+small_cnn,Cape May Warbler,30,1,5,0.033333,0.200000,0.057143,Canada Warbler,2
+small_cnn,Cerulean Warbler,30,7,100,0.233333,0.070000,0.107692,Indigo Bunting,5
+small_cnn,Chestnut sided Warbler,30,0,21,0.000000,0.000000,0.000000,Mourning Warbler,3
+small_cnn,Golden winged Warbler,29,2,24,0.068966,0.083333,0.075472,Cerulean Warbler,3
+small_cnn,Hooded Warbler,30,1,3,0.033333,0.333333,0.060606,Canada Warbler,6
+small_cnn,Kentucky Warbler,29,1,30,0.034483,0.033333,0.033898,Green Violetear,4
+small_cnn,Magnolia Warbler,29,2,25,0.068966,0.080000,0.074074,Canada Warbler,4
+small_cnn,Mourning Warbler,30,0,15,0.000000,0.000000,0.000000,Cerulean Warbler,3
+small_cnn,Myrtle Warbler,30,0,0,0.000000,,0.000000,American Three toed Woodpecker,4
+small_cnn,Nashville Warbler,30,0,0,0.000000,,0.000000,Canada Warbler,3
+small_cnn,Orange crowned Warbler,30,0,6,0.000000,0.000000,0.000000,Song Sparrow,3
+small_cnn,Palm Warbler,30,0,2,0.000000,0.000000,0.000000,Cerulean Warbler,2
+small_cnn,Pine Warbler,30,3,34,0.100000,0.088235,0.093750,Scott Oriole,4
+small_cnn,Prairie Warbler,30,1,3,0.033333,0.333333,0.060606,Canada Warbler,9
+small_cnn,Prothonotary Warbler,30,4,34,0.133333,0.117647,0.125000,Scott Oriole,4
+small_cnn,Swainson Warbler,26,0,3,0.000000,0.000000,0.000000,Tree Swallow,3
+small_cnn,Tennessee Warbler,29,0,4,0.000000,0.000000,0.000000,Black capped Vireo,2
+small_cnn,Wilson Warbler,30,5,41,0.166667,0.121951,0.140845,Canada Warbler,5
+small_cnn,Worm eating Warbler,29,1,5,0.034483,0.200000,0.058824,Cerulean Warbler,3
+small_cnn,Yellow Warbler,30,2,19,0.066667,0.105263,0.081633,Canada Warbler,4
+small_cnn,Northern Waterthrush,30,1,38,0.033333,0.026316,0.029412,Chuck will Widow,3
+small_cnn,Louisiana Waterthrush,30,3,46,0.100000,0.065217,0.078947,American Pipit,3
+small_cnn,Bohemian Waxwing,30,2,23,0.066667,0.086957,0.075472,Pine Grosbeak,5
+small_cnn,Cedar Waxwing,30,0,0,0.000000,,0.000000,Indigo Bunting,3
+small_cnn,American Three toed Woodpecker,20,10,102,0.500000,0.098039,0.163934,Brewer Blackbird,3
+small_cnn,Pileated Woodpecker,30,2,13,0.066667,0.153846,0.093023,American Three toed Woodpecker,7
+small_cnn,Red bellied Woodpecker,30,2,5,0.066667,0.400000,0.114286,American Three toed Woodpecker,3
+small_cnn,Red cockaded Woodpecker,29,6,43,0.206897,0.139535,0.166667,American Three toed Woodpecker,9
+small_cnn,Red headed Woodpecker,30,1,5,0.033333,0.200000,0.057143,Frigatebird,4
+small_cnn,Downy Woodpecker,30,3,21,0.100000,0.142857,0.117647,American Three toed Woodpecker,3
+small_cnn,Bewick Wren,30,0,4,0.000000,0.000000,0.000000,Carolina Wren,3
+small_cnn,Cactus Wren,30,3,14,0.100000,0.214286,0.136364,Nighthawk,4
+small_cnn,Carolina Wren,30,0,33,0.000000,0.000000,0.000000,Field Sparrow,3
+small_cnn,House Wren,30,1,9,0.033333,0.111111,0.051282,Nelson Sharp tailed Sparrow,3
+small_cnn,Marsh Wren,30,0,1,0.000000,0.000000,0.000000,Baird Sparrow,2
+small_cnn,Rock Wren,30,1,29,0.033333,0.034483,0.033898,Horned Lark,4
+small_cnn,Winter Wren,30,1,13,0.033333,0.076923,0.046512,Green Violetear,3
+small_cnn,Common Yellowthroat,30,0,0,0.000000,,0.000000,Canada Warbler,3
+frozen_resnet18,Black footed Albatross,30,15,21,0.500000,0.714286,0.588235,Sooty Albatross,6
+frozen_resnet18,Laysan Albatross,30,17,26,0.566667,0.653846,0.607143,Western Gull,5
+frozen_resnet18,Sooty Albatross,28,17,34,0.607143,0.500000,0.548387,Black Tern,1
+frozen_resnet18,Groove billed Ani,30,22,25,0.733333,0.880000,0.800000,Common Raven,2
+frozen_resnet18,Crested Auklet,14,9,19,0.642857,0.473684,0.545455,Parakeet Auklet,2
+frozen_resnet18,Least Auklet,11,7,8,0.636364,0.875000,0.736842,Artic Tern,1
+frozen_resnet18,Parakeet Auklet,23,20,30,0.869565,0.666667,0.754717,Black capped Vireo,1
+frozen_resnet18,Rhinoceros Auklet,18,9,15,0.500000,0.600000,0.545455,Crested Auklet,3
+frozen_resnet18,Brewer Blackbird,29,5,16,0.172414,0.312500,0.222222,Boat tailed Grackle,8
+frozen_resnet18,Red winged Blackbird,30,15,17,0.500000,0.882353,0.638298,American Redstart,4
+frozen_resnet18,Rusty Blackbird,30,14,45,0.466667,0.311111,0.373333,Brewer Blackbird,4
+frozen_resnet18,Yellow headed Blackbird,26,25,27,0.961538,0.925926,0.943396,Frigatebird,1
+frozen_resnet18,Bobolink,30,19,20,0.633333,0.950000,0.760000,Black throated Blue Warbler,2
+frozen_resnet18,Indigo Bunting,30,15,18,0.500000,0.833333,0.625000,Blue Grosbeak,15
+frozen_resnet18,Lazuli Bunting,28,26,34,0.928571,0.764706,0.838710,Blue Grosbeak,1
+frozen_resnet18,Painted Bunting,28,21,23,0.750000,0.913043,0.823529,Summer Tanager,3
+frozen_resnet18,Cardinal,27,16,29,0.592593,0.551724,0.571429,Summer Tanager,7
+frozen_resnet18,Spotted Catbird,15,15,25,1.000000,0.600000,0.750000,,0
+frozen_resnet18,Gray Catbird,29,22,34,0.758621,0.647059,0.698413,Boat tailed Grackle,2
+frozen_resnet18,Yellow breasted Chat,29,14,22,0.482759,0.636364,0.549020,Common Yellowthroat,2
+frozen_resnet18,Eastern Towhee,30,13,14,0.433333,0.928571,0.590909,American Redstart,9
+frozen_resnet18,Chuck will Widow,25,20,32,0.800000,0.625000,0.701754,Whip poor Will,5
+frozen_resnet18,Brandt Cormorant,29,16,38,0.551724,0.421053,0.477612,Boat tailed Grackle,2
+frozen_resnet18,Red faced Cormorant,22,16,22,0.727273,0.727273,0.727273,White necked Raven,2
+frozen_resnet18,Pelagic Cormorant,30,4,8,0.133333,0.500000,0.210526,Brandt Cormorant,15
+frozen_resnet18,Bronzed Cowbird,30,24,35,0.800000,0.685714,0.738462,Boat tailed Grackle,3
+frozen_resnet18,Shiny Cowbird,30,4,10,0.133333,0.400000,0.200000,Boat tailed Grackle,8
+frozen_resnet18,Brown Creeper,29,22,41,0.758621,0.536585,0.628571,American Three toed Woodpecker,1
+frozen_resnet18,American Crow,30,1,5,0.033333,0.200000,0.057143,Boat tailed Grackle,8
+frozen_resnet18,Fish Crow,30,7,26,0.233333,0.269231,0.250000,Boat tailed Grackle,10
+frozen_resnet18,Black billed Cuckoo,30,25,78,0.833333,0.320513,0.462963,Carolina Wren,1
+frozen_resnet18,Mangrove Cuckoo,23,9,12,0.391304,0.750000,0.514286,Black billed Cuckoo,6
+frozen_resnet18,Yellow billed Cuckoo,29,7,9,0.241379,0.777778,0.368421,Black billed Cuckoo,13
+frozen_resnet18,Gray crowned Rosy Finch,29,15,17,0.517241,0.882353,0.652174,Carolina Wren,2
+frozen_resnet18,Purple Finch,30,20,21,0.666667,0.952381,0.784314,Summer Tanager,5
+frozen_resnet18,Northern Flicker,30,18,18,0.600000,1.000000,0.750000,Red bellied Woodpecker,6
+frozen_resnet18,Acadian Flycatcher,29,17,74,0.586207,0.229730,0.330097,Yellow bellied Flycatcher,7
+frozen_resnet18,Great Crested Flycatcher,30,6,8,0.200000,0.750000,0.315789,Tropical Kingbird,6
+frozen_resnet18,Least Flycatcher,29,7,26,0.241379,0.269231,0.254545,Acadian Flycatcher,12
+frozen_resnet18,Olive sided Flycatcher,30,11,16,0.366667,0.687500,0.478261,Bank Swallow,2
+frozen_resnet18,Scissor tailed Flycatcher,30,15,22,0.500000,0.681818,0.576923,Loggerhead Shrike,3
+frozen_resnet18,Vermilion Flycatcher,30,16,21,0.533333,0.761905,0.627451,Cardinal,7
+frozen_resnet18,Yellow bellied Flycatcher,29,8,35,0.275862,0.228571,0.250000,Acadian Flycatcher,6
+frozen_resnet18,Frigatebird,30,25,43,0.833333,0.581395,0.684932,Laysan Albatross,2
+frozen_resnet18,Northern Fulmar,30,5,11,0.166667,0.454545,0.243902,Herring Gull,3
+frozen_resnet18,Gadwall,30,28,53,0.933333,0.528302,0.674699,Horned Puffin,1
+frozen_resnet18,American Goldfinch,30,27,76,0.900000,0.355263,0.509434,Blue winged Warbler,1
+frozen_resnet18,European Goldfinch,30,27,29,0.900000,0.931034,0.915254,American Goldfinch,2
+frozen_resnet18,Boat tailed Grackle,30,16,80,0.533333,0.200000,0.290909,Brewer Blackbird,5
+frozen_resnet18,Eared Grebe,30,19,26,0.633333,0.730769,0.678571,Horned Grebe,9
+frozen_resnet18,Horned Grebe,30,19,36,0.633333,0.527778,0.575758,Eared Grebe,4
+frozen_resnet18,Pied billed Grebe,30,26,34,0.866667,0.764706,0.812500,Horned Grebe,2
+frozen_resnet18,Western Grebe,30,26,28,0.866667,0.928571,0.896552,Pacific Loon,2
+frozen_resnet18,Blue Grosbeak,30,21,43,0.700000,0.488372,0.575342,Florida Jay,2
+frozen_resnet18,Evening Grosbeak,30,18,19,0.600000,0.947368,0.734694,American Goldfinch,4
+frozen_resnet18,Pine Grosbeak,30,19,27,0.633333,0.703704,0.666667,Summer Tanager,3
+frozen_resnet18,Rose breasted Grosbeak,30,25,35,0.833333,0.714286,0.769231,Black throated Blue Warbler,3
+frozen_resnet18,Pigeon Guillemot,28,17,22,0.607143,0.772727,0.680000,Pacific Loon,2
+frozen_resnet18,California Gull,30,6,17,0.200000,0.352941,0.255319,Glaucous winged Gull,7
+frozen_resnet18,Glaucous winged Gull,29,9,31,0.310345,0.290323,0.300000,Western Gull,9
+frozen_resnet18,Heermann Gull,30,28,35,0.933333,0.800000,0.861538,Parakeet Auklet,1
+frozen_resnet18,Herring Gull,30,7,43,0.233333,0.162791,0.191781,Western Gull,11
+frozen_resnet18,Ivory Gull,30,26,34,0.866667,0.764706,0.812500,Caspian Tern,1
+frozen_resnet18,Ring billed Gull,30,1,2,0.033333,0.500000,0.062500,Glaucous winged Gull,11
+frozen_resnet18,Slaty backed Gull,20,7,21,0.350000,0.333333,0.341463,Western Gull,4
+frozen_resnet18,Western Gull,30,21,63,0.700000,0.333333,0.451613,Herring Gull,5
+frozen_resnet18,Anna Hummingbird,30,3,3,0.100000,1.000000,0.181818,Ruby throated Hummingbird,22
+frozen_resnet18,Ruby throated Hummingbird,30,23,63,0.766667,0.365079,0.494624,Green Violetear,2
+frozen_resnet18,Rufous Hummingbird,30,17,18,0.566667,0.944444,0.708333,Ruby throated Hummingbird,11
+frozen_resnet18,Green Violetear,30,29,36,0.966667,0.805556,0.878788,Spotted Catbird,1
+frozen_resnet18,Long tailed Jaeger,30,6,20,0.200000,0.300000,0.240000,Pomarine Jaeger,6
+frozen_resnet18,Pomarine Jaeger,30,11,21,0.366667,0.523810,0.431373,Long tailed Jaeger,4
+frozen_resnet18,Blue Jay,30,23,26,0.766667,0.884615,0.821429,Florida Jay,2
+frozen_resnet18,Florida Jay,30,27,37,0.900000,0.729730,0.805970,Boat tailed Grackle,2
+frozen_resnet18,Green Jay,27,20,21,0.740741,0.952381,0.833333,Black throated Blue Warbler,2
+frozen_resnet18,Dark eyed Junco,30,26,33,0.866667,0.787879,0.825397,Acadian Flycatcher,2
+frozen_resnet18,Tropical Kingbird,30,24,50,0.800000,0.480000,0.600000,Boat tailed Grackle,1
+frozen_resnet18,Gray Kingbird,29,3,8,0.103448,0.375000,0.162162,Loggerhead Shrike,11
+frozen_resnet18,Belted Kingfisher,30,17,31,0.566667,0.548387,0.557377,Ringed Kingfisher,4
+frozen_resnet18,Green Kingfisher,30,18,22,0.600000,0.818182,0.692308,Belted Kingfisher,3
+frozen_resnet18,Pied Kingfisher,30,26,32,0.866667,0.812500,0.838710,Belted Kingfisher,2
+frozen_resnet18,Ringed Kingfisher,30,17,25,0.566667,0.680000,0.618182,American Redstart,3
+frozen_resnet18,White breasted Kingfisher,30,22,23,0.733333,0.956522,0.830189,Pileated Woodpecker,2
+frozen_resnet18,Red legged Kittiwake,22,12,13,0.545455,0.923077,0.685714,Western Gull,3
+frozen_resnet18,Horned Lark,30,22,26,0.733333,0.846154,0.785714,White crowned Sparrow,2
+frozen_resnet18,Pacific Loon,30,24,35,0.800000,0.685714,0.738462,Pied billed Grebe,2
+frozen_resnet18,Mallard,30,22,22,0.733333,1.000000,0.846154,Gadwall,5
+frozen_resnet18,Western Meadowlark,30,21,25,0.700000,0.840000,0.763636,Sage Thrasher,2
+frozen_resnet18,Hooded Merganser,30,23,23,0.766667,1.000000,0.867925,Gadwall,4
+frozen_resnet18,Red breasted Merganser,30,22,28,0.733333,0.785714,0.758621,Horned Grebe,3
+frozen_resnet18,Mockingbird,30,0,0,0.000000,,0.000000,Sage Thrasher,6
+frozen_resnet18,Nighthawk,30,16,23,0.533333,0.695652,0.603774,Whip poor Will,7
+frozen_resnet18,Clark Nutcracker,30,28,37,0.933333,0.756757,0.835821,Rock Wren,1
+frozen_resnet18,White breasted Nuthatch,30,13,13,0.433333,1.000000,0.604651,Loggerhead Shrike,4
+frozen_resnet18,Baltimore Oriole,30,22,35,0.733333,0.628571,0.676923,Hooded Oriole,3
+frozen_resnet18,Hooded Oriole,30,11,27,0.366667,0.407407,0.385965,Baltimore Oriole,8
+frozen_resnet18,Orchard Oriole,29,10,12,0.344828,0.833333,0.487805,American Redstart,6
+frozen_resnet18,Scott Oriole,30,13,13,0.433333,1.000000,0.604651,Magnolia Warbler,4
+frozen_resnet18,Ovenbird,30,17,21,0.566667,0.809524,0.666667,Grasshopper Sparrow,6
+frozen_resnet18,Brown Pelican,30,24,24,0.800000,1.000000,0.888889,Frigatebird,3
+frozen_resnet18,White Pelican,20,19,28,0.950000,0.678571,0.791667,California Gull,1
+frozen_resnet18,Western Wood Pewee,30,0,0,0.000000,,0.000000,Acadian Flycatcher,8
+frozen_resnet18,Sayornis,30,11,34,0.366667,0.323529,0.343750,Least Flycatcher,3
+frozen_resnet18,American Pipit,30,12,19,0.400000,0.631579,0.489796,Sage Thrasher,6
+frozen_resnet18,Whip poor Will,18,14,30,0.777778,0.466667,0.583333,Chuck will Widow,4
+frozen_resnet18,Horned Puffin,30,28,52,0.933333,0.538462,0.682927,Frigatebird,1
+frozen_resnet18,Common Raven,30,16,36,0.533333,0.444444,0.484848,American Crow,2
+frozen_resnet18,White necked Raven,30,16,33,0.533333,0.484848,0.507937,Common Raven,6
+frozen_resnet18,American Redstart,30,27,61,0.900000,0.442623,0.593407,Philadelphia Vireo,1
+frozen_resnet18,Geococcyx,30,26,36,0.866667,0.722222,0.787879,Grasshopper Sparrow,2
+frozen_resnet18,Loggerhead Shrike,30,22,117,0.733333,0.188034,0.299320,Great Grey Shrike,5
+frozen_resnet18,Great Grey Shrike,30,13,44,0.433333,0.295455,0.351351,Loggerhead Shrike,14
+frozen_resnet18,Baird Sparrow,20,8,16,0.400000,0.500000,0.444444,Grasshopper Sparrow,7
+frozen_resnet18,Black throated Sparrow,30,6,7,0.200000,0.857143,0.324324,Loggerhead Shrike,14
+frozen_resnet18,Brewer Sparrow,28,5,11,0.178571,0.454545,0.256410,Vesper Sparrow,9
+frozen_resnet18,Chipping Sparrow,30,14,44,0.466667,0.318182,0.378378,Vesper Sparrow,3
+frozen_resnet18,Clay colored Sparrow,29,7,36,0.241379,0.194444,0.215385,Grasshopper Sparrow,9
+frozen_resnet18,House Sparrow,30,12,39,0.400000,0.307692,0.347826,Grasshopper Sparrow,2
+frozen_resnet18,Field Sparrow,29,3,7,0.103448,0.428571,0.166667,Grasshopper Sparrow,7
+frozen_resnet18,Fox Sparrow,30,17,35,0.566667,0.485714,0.523077,Sage Thrasher,6
+frozen_resnet18,Grasshopper Sparrow,30,19,146,0.633333,0.130137,0.215909,Sage Thrasher,4
+frozen_resnet18,Harris Sparrow,30,23,38,0.766667,0.605263,0.676471,Grasshopper Sparrow,3
+frozen_resnet18,Henslow Sparrow,30,9,19,0.300000,0.473684,0.367347,Grasshopper Sparrow,10
+frozen_resnet18,Le Conte Sparrow,29,10,15,0.344828,0.666667,0.454545,Grasshopper Sparrow,9
+frozen_resnet18,Lincoln Sparrow,29,7,10,0.241379,0.700000,0.358974,Grasshopper Sparrow,7
+frozen_resnet18,Nelson Sharp tailed Sparrow,30,11,14,0.366667,0.785714,0.500000,Grasshopper Sparrow,6
+frozen_resnet18,Savannah Sparrow,30,1,1,0.033333,1.000000,0.064516,Grasshopper Sparrow,11
+frozen_resnet18,Seaside Sparrow,30,9,9,0.300000,1.000000,0.461538,Sage Thrasher,7
+frozen_resnet18,Song Sparrow,30,2,7,0.066667,0.285714,0.108108,Vesper Sparrow,10
+frozen_resnet18,Tree Sparrow,30,1,2,0.033333,0.500000,0.062500,Chipping Sparrow,7
+frozen_resnet18,Vesper Sparrow,30,19,79,0.633333,0.240506,0.348624,Sage Thrasher,4
+frozen_resnet18,White crowned Sparrow,30,19,30,0.633333,0.633333,0.633333,House Sparrow,2
+frozen_resnet18,White throated Sparrow,30,19,28,0.633333,0.678571,0.655172,Chipping Sparrow,3
+frozen_resnet18,Cape Glossy Starling,30,21,21,0.700000,1.000000,0.823529,Bronzed Cowbird,2
+frozen_resnet18,Bank Swallow,30,9,28,0.300000,0.321429,0.310345,Loggerhead Shrike,3
+frozen_resnet18,Barn Swallow,30,21,34,0.700000,0.617647,0.656250,Cliff Swallow,3
+frozen_resnet18,Cliff Swallow,30,7,11,0.233333,0.636364,0.341463,Barn Swallow,6
+frozen_resnet18,Tree Swallow,30,16,19,0.533333,0.842105,0.653061,Loggerhead Shrike,6
+frozen_resnet18,Scarlet Tanager,30,6,7,0.200000,0.857143,0.324324,Summer Tanager,20
+frozen_resnet18,Summer Tanager,29,28,78,0.965517,0.358974,0.523364,Cardinal,1
+frozen_resnet18,Artic Tern,29,27,89,0.931034,0.303371,0.457627,Bank Swallow,1
+frozen_resnet18,Black Tern,30,4,6,0.133333,0.666667,0.222222,Artic Tern,4
+frozen_resnet18,Caspian Tern,30,8,36,0.266667,0.222222,0.242424,Artic Tern,18
+frozen_resnet18,Common Tern,30,2,5,0.066667,0.400000,0.114286,Artic Tern,10
+frozen_resnet18,Elegant Tern,30,2,2,0.066667,1.000000,0.125000,Caspian Tern,11
+frozen_resnet18,Forsters Tern,30,7,29,0.233333,0.241379,0.237288,Caspian Tern,7
+frozen_resnet18,Least Tern,30,10,18,0.333333,0.555556,0.416667,Forsters Tern,7
+frozen_resnet18,Green tailed Towhee,30,22,27,0.733333,0.814815,0.771930,White eyed Vireo,3
+frozen_resnet18,Brown Thrasher,29,5,5,0.172414,1.000000,0.294118,Sage Thrasher,7
+frozen_resnet18,Sage Thrasher,30,24,125,0.800000,0.192000,0.309677,American Pipit,2
+frozen_resnet18,Black capped Vireo,21,15,20,0.714286,0.750000,0.731707,Black throated Blue Warbler,2
+frozen_resnet18,Blue headed Vireo,30,3,7,0.100000,0.428571,0.162162,Red eyed Vireo,7
+frozen_resnet18,Philadelphia Vireo,29,12,24,0.413793,0.500000,0.452830,American Goldfinch,3
+frozen_resnet18,Red eyed Vireo,30,14,83,0.466667,0.168675,0.247788,Black billed Cuckoo,6
+frozen_resnet18,Warbling Vireo,30,0,2,0.000000,0.000000,0.000000,Red eyed Vireo,10
+frozen_resnet18,White eyed Vireo,30,16,71,0.533333,0.225352,0.316832,Red eyed Vireo,6
+frozen_resnet18,Yellow throated Vireo,29,2,2,0.068966,1.000000,0.129032,White eyed Vireo,6
+frozen_resnet18,Bay breasted Warbler,30,24,26,0.800000,0.923077,0.857143,Grasshopper Sparrow,2
+frozen_resnet18,Black and white Warbler,30,25,44,0.833333,0.568182,0.675676,Brown Creeper,2
+frozen_resnet18,Black throated Blue Warbler,29,27,76,0.931034,0.355263,0.514286,Belted Kingfisher,1
+frozen_resnet18,Blue winged Warbler,30,6,14,0.200000,0.428571,0.272727,American Goldfinch,10
+frozen_resnet18,Canada Warbler,30,7,10,0.233333,0.700000,0.350000,Kentucky Warbler,9
+frozen_resnet18,Cape May Warbler,30,9,10,0.300000,0.900000,0.450000,Prairie Warbler,9
+frozen_resnet18,Cerulean Warbler,30,13,15,0.433333,0.866667,0.577778,Black throated Blue Warbler,5
+frozen_resnet18,Chestnut sided Warbler,30,14,15,0.466667,0.933333,0.622222,Magnolia Warbler,2
+frozen_resnet18,Golden winged Warbler,29,23,36,0.793103,0.638889,0.707692,White eyed Vireo,2
+frozen_resnet18,Hooded Warbler,30,5,9,0.166667,0.555556,0.256410,Kentucky Warbler,5
+frozen_resnet18,Kentucky Warbler,29,17,45,0.586207,0.377778,0.459459,Common Yellowthroat,3
+frozen_resnet18,Magnolia Warbler,29,20,50,0.689655,0.400000,0.506329,Prairie Warbler,4
+frozen_resnet18,Mourning Warbler,30,7,8,0.233333,0.875000,0.368421,Common Yellowthroat,6
+frozen_resnet18,Myrtle Warbler,30,7,14,0.233333,0.500000,0.318182,Black throated Blue Warbler,3
+frozen_resnet18,Nashville Warbler,30,1,2,0.033333,0.500000,0.062500,Orange crowned Warbler,10
+frozen_resnet18,Orange crowned Warbler,30,12,66,0.400000,0.181818,0.250000,White eyed Vireo,5
+frozen_resnet18,Palm Warbler,30,9,11,0.300000,0.818182,0.439024,Orange crowned Warbler,3
+frozen_resnet18,Pine Warbler,30,9,16,0.300000,0.562500,0.391304,Orange crowned Warbler,5
+frozen_resnet18,Prairie Warbler,30,18,47,0.600000,0.382979,0.467532,American Goldfinch,3
+frozen_resnet18,Prothonotary Warbler,30,20,43,0.666667,0.465116,0.547945,American Goldfinch,6
+frozen_resnet18,Swainson Warbler,26,10,23,0.384615,0.434783,0.408163,Carolina Wren,3
+frozen_resnet18,Tennessee Warbler,29,1,10,0.034483,0.100000,0.051282,Red eyed Vireo,8
+frozen_resnet18,Wilson Warbler,30,17,36,0.566667,0.472222,0.515152,Orange crowned Warbler,4
+frozen_resnet18,Worm eating Warbler,29,15,39,0.517241,0.384615,0.441176,Red eyed Vireo,3
+frozen_resnet18,Yellow Warbler,30,1,1,0.033333,1.000000,0.064516,Wilson Warbler,11
+frozen_resnet18,Northern Waterthrush,30,10,14,0.333333,0.714286,0.454545,Fox Sparrow,3
+frozen_resnet18,Louisiana Waterthrush,30,18,23,0.600000,0.782609,0.679245,Northern Waterthrush,3
+frozen_resnet18,Bohemian Waxwing,30,15,21,0.500000,0.714286,0.588235,Cedar Waxwing,12
+frozen_resnet18,Cedar Waxwing,30,28,52,0.933333,0.538462,0.682927,Bohemian Waxwing,1
+frozen_resnet18,American Three toed Woodpecker,20,8,10,0.400000,0.800000,0.533333,Red cockaded Woodpecker,4
+frozen_resnet18,Pileated Woodpecker,30,30,40,1.000000,0.750000,0.857143,,0
+frozen_resnet18,Red bellied Woodpecker,30,29,38,0.966667,0.763158,0.852941,Grasshopper Sparrow,1
+frozen_resnet18,Red cockaded Woodpecker,29,25,32,0.862069,0.781250,0.819672,Brown Creeper,2
+frozen_resnet18,Red headed Woodpecker,30,20,22,0.666667,0.909091,0.769231,Red bellied Woodpecker,3
+frozen_resnet18,Downy Woodpecker,30,27,28,0.900000,0.964286,0.931034,Red cockaded Woodpecker,2
+frozen_resnet18,Bewick Wren,30,11,27,0.366667,0.407407,0.385965,House Wren,4
+frozen_resnet18,Cactus Wren,30,6,7,0.200000,0.857143,0.324324,Sage Thrasher,8
+frozen_resnet18,Carolina Wren,30,19,50,0.633333,0.380000,0.475000,House Wren,3
+frozen_resnet18,House Wren,30,21,57,0.700000,0.368421,0.482759,Carolina Wren,2
+frozen_resnet18,Marsh Wren,30,14,25,0.466667,0.560000,0.509091,Bewick Wren,3
+frozen_resnet18,Rock Wren,30,21,35,0.700000,0.600000,0.646154,Bewick Wren,2
+frozen_resnet18,Winter Wren,30,16,21,0.533333,0.761905,0.627451,House Wren,8
+frozen_resnet18,Common Yellowthroat,30,24,59,0.800000,0.406780,0.539326,Black billed Cuckoo,1
+finetuned_resnet18,Black footed Albatross,30,20,31,0.666667,0.645161,0.655738,Sooty Albatross,6
+finetuned_resnet18,Laysan Albatross,30,18,25,0.600000,0.720000,0.654545,Sooty Albatross,3
+finetuned_resnet18,Sooty Albatross,28,23,44,0.821429,0.522727,0.638889,Black footed Albatross,3
+finetuned_resnet18,Groove billed Ani,30,23,27,0.766667,0.851852,0.807018,Common Raven,3
+finetuned_resnet18,Crested Auklet,14,10,12,0.714286,0.833333,0.769231,Parakeet Auklet,2
+finetuned_resnet18,Least Auklet,11,10,11,0.909091,0.909091,0.909091,Rhinoceros Auklet,1
+finetuned_resnet18,Parakeet Auklet,23,23,26,1.000000,0.884615,0.938776,,0
+finetuned_resnet18,Rhinoceros Auklet,18,16,27,0.888889,0.592593,0.711111,Crested Auklet,1
+finetuned_resnet18,Brewer Blackbird,29,16,40,0.551724,0.400000,0.463768,American Crow,3
+finetuned_resnet18,Red winged Blackbird,30,26,28,0.866667,0.928571,0.896552,Bobolink,1
+finetuned_resnet18,Rusty Blackbird,30,17,30,0.566667,0.566667,0.566667,Brewer Blackbird,5
+finetuned_resnet18,Yellow headed Blackbird,26,25,26,0.961538,0.961538,0.961538,Frigatebird,1
+finetuned_resnet18,Bobolink,30,26,28,0.866667,0.928571,0.896552,Common Yellowthroat,1
+finetuned_resnet18,Indigo Bunting,30,28,34,0.933333,0.823529,0.875000,Blue Grosbeak,1
+finetuned_resnet18,Lazuli Bunting,28,27,31,0.964286,0.870968,0.915254,Florida Jay,1
+finetuned_resnet18,Painted Bunting,28,25,25,0.892857,1.000000,0.943396,Blue headed Vireo,1
+finetuned_resnet18,Cardinal,27,25,29,0.925926,0.862069,0.892857,Field Sparrow,1
+finetuned_resnet18,Spotted Catbird,15,15,17,1.000000,0.882353,0.937500,,0
+finetuned_resnet18,Gray Catbird,29,18,21,0.620690,0.857143,0.720000,Brewer Blackbird,2
+finetuned_resnet18,Yellow breasted Chat,29,20,24,0.689655,0.833333,0.754717,Hooded Oriole,2
+finetuned_resnet18,Eastern Towhee,30,26,27,0.866667,0.962963,0.912281,Orchard Oriole,2
+finetuned_resnet18,Chuck will Widow,25,14,28,0.560000,0.500000,0.528302,Whip poor Will,8
+finetuned_resnet18,Brandt Cormorant,29,19,37,0.655172,0.513514,0.575758,Pelagic Cormorant,5
+finetuned_resnet18,Red faced Cormorant,22,19,23,0.863636,0.826087,0.844444,Brandt Cormorant,1
+finetuned_resnet18,Pelagic Cormorant,30,8,18,0.266667,0.444444,0.333333,Brandt Cormorant,11
+finetuned_resnet18,Bronzed Cowbird,30,23,23,0.766667,1.000000,0.867925,Shiny Cowbird,3
+finetuned_resnet18,Shiny Cowbird,30,13,26,0.433333,0.500000,0.464286,Fish Crow,4
+finetuned_resnet18,Brown Creeper,29,25,30,0.862069,0.833333,0.847458,Black throated Sparrow,1
+finetuned_resnet18,American Crow,30,8,34,0.266667,0.235294,0.250000,Common Raven,11
+finetuned_resnet18,Fish Crow,30,14,39,0.466667,0.358974,0.405797,American Crow,4
+finetuned_resnet18,Black billed Cuckoo,30,20,27,0.666667,0.740741,0.701754,Yellow billed Cuckoo,3
+finetuned_resnet18,Mangrove Cuckoo,23,14,21,0.608696,0.666667,0.636364,Bank Swallow,1
+finetuned_resnet18,Yellow billed Cuckoo,29,18,30,0.620690,0.600000,0.610169,Black billed Cuckoo,3
+finetuned_resnet18,Gray crowned Rosy Finch,29,25,27,0.862069,0.925926,0.892857,Carolina Wren,1
+finetuned_resnet18,Purple Finch,30,29,33,0.966667,0.878788,0.920635,Pine Grosbeak,1
+finetuned_resnet18,Northern Flicker,30,28,31,0.933333,0.903226,0.918033,Cactus Wren,1
+finetuned_resnet18,Acadian Flycatcher,29,12,24,0.413793,0.500000,0.452830,Least Flycatcher,8
+finetuned_resnet18,Great Crested Flycatcher,30,17,21,0.566667,0.809524,0.666667,Tropical Kingbird,3
+finetuned_resnet18,Least Flycatcher,29,11,41,0.379310,0.268293,0.314286,Acadian Flycatcher,4
+finetuned_resnet18,Olive sided Flycatcher,30,15,37,0.500000,0.405405,0.447761,Least Flycatcher,2
+finetuned_resnet18,Scissor tailed Flycatcher,30,24,33,0.800000,0.727273,0.761905,Elegant Tern,2
+finetuned_resnet18,Vermilion Flycatcher,30,26,27,0.866667,0.962963,0.912281,Scarlet Tanager,3
+finetuned_resnet18,Yellow bellied Flycatcher,29,13,24,0.448276,0.541667,0.490566,Least Flycatcher,4
+finetuned_resnet18,Frigatebird,30,23,27,0.766667,0.851852,0.807018,Laysan Albatross,4
+finetuned_resnet18,Northern Fulmar,30,20,27,0.666667,0.740741,0.701754,Sooty Albatross,2
+finetuned_resnet18,Gadwall,30,28,39,0.933333,0.717949,0.811594,Black Tern,1
+finetuned_resnet18,American Goldfinch,30,25,30,0.833333,0.833333,0.833333,Blue winged Warbler,1
+finetuned_resnet18,European Goldfinch,30,29,32,0.966667,0.906250,0.935484,Great Crested Flycatcher,1
+finetuned_resnet18,Boat tailed Grackle,30,7,19,0.233333,0.368421,0.285714,Brewer Blackbird,7
+finetuned_resnet18,Eared Grebe,30,22,28,0.733333,0.785714,0.758621,Horned Grebe,5
+finetuned_resnet18,Horned Grebe,30,24,32,0.800000,0.750000,0.774194,Eared Grebe,3
+finetuned_resnet18,Pied billed Grebe,30,28,33,0.933333,0.848485,0.888889,Eared Grebe,1
+finetuned_resnet18,Western Grebe,30,27,29,0.900000,0.931034,0.915254,Pacific Loon,3
+finetuned_resnet18,Blue Grosbeak,30,21,22,0.700000,0.954545,0.807692,Indigo Bunting,3
+finetuned_resnet18,Evening Grosbeak,30,25,26,0.833333,0.961538,0.892857,Hooded Oriole,2
+finetuned_resnet18,Pine Grosbeak,30,25,29,0.833333,0.862069,0.847458,Purple Finch,4
+finetuned_resnet18,Rose breasted Grosbeak,30,29,29,0.966667,1.000000,0.983051,Orchard Oriole,1
+finetuned_resnet18,Pigeon Guillemot,28,21,26,0.750000,0.807692,0.777778,Rhinoceros Auklet,2
+finetuned_resnet18,California Gull,30,6,20,0.200000,0.300000,0.240000,Ring billed Gull,8
+finetuned_resnet18,Glaucous winged Gull,29,13,23,0.448276,0.565217,0.500000,Western Gull,6
+finetuned_resnet18,Heermann Gull,30,29,30,0.966667,0.966667,0.966667,California Gull,1
+finetuned_resnet18,Herring Gull,30,7,22,0.233333,0.318182,0.269231,Western Gull,8
+finetuned_resnet18,Ivory Gull,30,27,33,0.900000,0.818182,0.857143,Ring billed Gull,2
+finetuned_resnet18,Ring billed Gull,30,15,41,0.500000,0.365854,0.422535,Glaucous winged Gull,4
+finetuned_resnet18,Slaty backed Gull,20,11,26,0.550000,0.423077,0.478261,Western Gull,2
+finetuned_resnet18,Western Gull,30,20,45,0.666667,0.444444,0.533333,California Gull,3
+finetuned_resnet18,Anna Hummingbird,30,20,35,0.666667,0.571429,0.615385,Rufous Hummingbird,5
+finetuned_resnet18,Ruby throated Hummingbird,30,16,20,0.533333,0.800000,0.640000,Anna Hummingbird,9
+finetuned_resnet18,Rufous Hummingbird,30,25,31,0.833333,0.806452,0.819672,Anna Hummingbird,3
+finetuned_resnet18,Green Violetear,30,28,30,0.933333,0.933333,0.933333,Chuck will Widow,1
+finetuned_resnet18,Long tailed Jaeger,30,11,19,0.366667,0.578947,0.448980,Pomarine Jaeger,7
+finetuned_resnet18,Pomarine Jaeger,30,14,26,0.466667,0.538462,0.500000,Black footed Albatross,3
+finetuned_resnet18,Blue Jay,30,28,33,0.933333,0.848485,0.888889,Bewick Wren,1
+finetuned_resnet18,Florida Jay,30,29,32,0.966667,0.906250,0.935484,Gray Catbird,1
+finetuned_resnet18,Green Jay,27,25,26,0.925926,0.961538,0.943396,Indigo Bunting,1
+finetuned_resnet18,Dark eyed Junco,30,28,33,0.933333,0.848485,0.888889,Scissor tailed Flycatcher,1
+finetuned_resnet18,Tropical Kingbird,30,28,36,0.933333,0.777778,0.848485,Gray Kingbird,1
+finetuned_resnet18,Gray Kingbird,29,20,42,0.689655,0.476190,0.563380,Bank Swallow,3
+finetuned_resnet18,Belted Kingfisher,30,22,29,0.733333,0.758621,0.745763,Green Kingfisher,2
+finetuned_resnet18,Green Kingfisher,30,24,29,0.800000,0.827586,0.813559,Ringed Kingfisher,3
+finetuned_resnet18,Pied Kingfisher,30,26,31,0.866667,0.838710,0.852459,Belted Kingfisher,2
+finetuned_resnet18,Ringed Kingfisher,30,23,28,0.766667,0.821429,0.793103,Belted Kingfisher,3
+finetuned_resnet18,White breasted Kingfisher,30,28,29,0.933333,0.965517,0.949153,Scissor tailed Flycatcher,1
+finetuned_resnet18,Red legged Kittiwake,22,16,21,0.727273,0.761905,0.744186,Ring billed Gull,2
+finetuned_resnet18,Horned Lark,30,27,31,0.900000,0.870968,0.885246,American Pipit,1
+finetuned_resnet18,Pacific Loon,30,25,35,0.833333,0.714286,0.769231,Rhinoceros Auklet,2
+finetuned_resnet18,Mallard,30,22,22,0.733333,1.000000,0.846154,Gadwall,5
+finetuned_resnet18,Western Meadowlark,30,26,28,0.866667,0.928571,0.896552,Geococcyx,1
+finetuned_resnet18,Hooded Merganser,30,24,25,0.800000,0.960000,0.872727,Gadwall,3
+finetuned_resnet18,Red breasted Merganser,30,24,30,0.800000,0.800000,0.800000,Caspian Tern,1
+finetuned_resnet18,Mockingbird,30,11,21,0.366667,0.523810,0.431373,Gray Kingbird,3
+finetuned_resnet18,Nighthawk,30,22,31,0.733333,0.709677,0.721311,Whip poor Will,5
+finetuned_resnet18,Clark Nutcracker,30,30,32,1.000000,0.937500,0.967742,,0
+finetuned_resnet18,White breasted Nuthatch,30,28,31,0.933333,0.903226,0.918033,Gray Kingbird,1
+finetuned_resnet18,Baltimore Oriole,30,23,26,0.766667,0.884615,0.821429,American Goldfinch,2
+finetuned_resnet18,Hooded Oriole,30,24,33,0.800000,0.727273,0.761905,Baltimore Oriole,1
+finetuned_resnet18,Orchard Oriole,29,19,26,0.655172,0.730769,0.690909,Baltimore Oriole,2
+finetuned_resnet18,Scott Oriole,30,28,32,0.933333,0.875000,0.903226,Pine Warbler,1
+finetuned_resnet18,Ovenbird,30,25,28,0.833333,0.892857,0.862069,Acadian Flycatcher,1
+finetuned_resnet18,Brown Pelican,30,27,27,0.900000,1.000000,0.947368,Frigatebird,1
+finetuned_resnet18,White Pelican,20,19,27,0.950000,0.703704,0.808511,Slaty backed Gull,1
+finetuned_resnet18,Western Wood Pewee,30,11,27,0.366667,0.407407,0.385965,Olive sided Flycatcher,6
+finetuned_resnet18,Sayornis,30,18,33,0.600000,0.545455,0.571429,Least Flycatcher,3
+finetuned_resnet18,American Pipit,30,19,29,0.633333,0.655172,0.644068,Savannah Sparrow,2
+finetuned_resnet18,Whip poor Will,18,15,31,0.833333,0.483871,0.612245,Chuck will Widow,3
+finetuned_resnet18,Horned Puffin,30,25,25,0.833333,1.000000,0.909091,Crested Auklet,1
+finetuned_resnet18,Common Raven,30,11,36,0.366667,0.305556,0.333333,American Crow,10
+finetuned_resnet18,White necked Raven,30,18,22,0.600000,0.818182,0.692308,Common Raven,7
+finetuned_resnet18,American Redstart,30,25,26,0.833333,0.961538,0.892857,Black Tern,1
+finetuned_resnet18,Geococcyx,30,26,30,0.866667,0.866667,0.866667,Cactus Wren,2
+finetuned_resnet18,Loggerhead Shrike,30,15,18,0.500000,0.833333,0.625000,Great Grey Shrike,9
+finetuned_resnet18,Great Grey Shrike,30,23,37,0.766667,0.621622,0.686567,Black throated Sparrow,2
+finetuned_resnet18,Baird Sparrow,20,14,28,0.700000,0.500000,0.583333,Grasshopper Sparrow,3
+finetuned_resnet18,Black throated Sparrow,30,27,38,0.900000,0.710526,0.794118,Black Tern,1
+finetuned_resnet18,Brewer Sparrow,28,15,29,0.535714,0.517241,0.526316,Clay colored Sparrow,3
+finetuned_resnet18,Chipping Sparrow,30,8,15,0.266667,0.533333,0.355556,Tree Sparrow,14
+finetuned_resnet18,Clay colored Sparrow,29,15,24,0.517241,0.625000,0.566038,Grasshopper Sparrow,3
+finetuned_resnet18,House Sparrow,30,13,24,0.433333,0.541667,0.481481,Brewer Sparrow,3
+finetuned_resnet18,Field Sparrow,29,17,30,0.586207,0.566667,0.576271,Tree Sparrow,3
+finetuned_resnet18,Fox Sparrow,30,23,30,0.766667,0.766667,0.766667,Palm Warbler,2
+finetuned_resnet18,Grasshopper Sparrow,30,21,31,0.700000,0.677419,0.688525,Baird Sparrow,2
+finetuned_resnet18,Harris Sparrow,30,25,28,0.833333,0.892857,0.862069,Brewer Sparrow,1
+finetuned_resnet18,Henslow Sparrow,30,21,23,0.700000,0.913043,0.792453,Baird Sparrow,4
+finetuned_resnet18,Le Conte Sparrow,29,20,28,0.689655,0.714286,0.701754,Nelson Sharp tailed Sparrow,2
+finetuned_resnet18,Lincoln Sparrow,29,21,29,0.724138,0.724138,0.724138,Song Sparrow,3
+finetuned_resnet18,Nelson Sharp tailed Sparrow,30,19,24,0.633333,0.791667,0.703704,Le Conte Sparrow,3
+finetuned_resnet18,Savannah Sparrow,30,21,35,0.700000,0.600000,0.646154,Song Sparrow,2
+finetuned_resnet18,Seaside Sparrow,30,23,27,0.766667,0.851852,0.807018,Brewer Blackbird,1
+finetuned_resnet18,Song Sparrow,30,16,29,0.533333,0.551724,0.542373,Fox Sparrow,3
+finetuned_resnet18,Tree Sparrow,30,18,41,0.600000,0.439024,0.507042,House Sparrow,5
+finetuned_resnet18,Vesper Sparrow,30,19,28,0.633333,0.678571,0.655172,Savannah Sparrow,3
+finetuned_resnet18,White crowned Sparrow,30,24,30,0.800000,0.800000,0.800000,Black throated Sparrow,1
+finetuned_resnet18,White throated Sparrow,30,24,27,0.800000,0.888889,0.842105,White crowned Sparrow,2
+finetuned_resnet18,Cape Glossy Starling,30,30,36,1.000000,0.833333,0.909091,,0
+finetuned_resnet18,Bank Swallow,30,16,28,0.533333,0.571429,0.551724,Gray Kingbird,2
+finetuned_resnet18,Barn Swallow,30,21,25,0.700000,0.840000,0.763636,Cliff Swallow,3
+finetuned_resnet18,Cliff Swallow,30,20,28,0.666667,0.714286,0.689655,Barn Swallow,2
+finetuned_resnet18,Tree Swallow,30,21,25,0.700000,0.840000,0.763636,Bank Swallow,1
+finetuned_resnet18,Scarlet Tanager,30,26,31,0.866667,0.838710,0.852459,Cardinal,2
+finetuned_resnet18,Summer Tanager,29,28,31,0.965517,0.903226,0.933333,Scarlet Tanager,1
+finetuned_resnet18,Artic Tern,29,23,42,0.793103,0.547619,0.647887,Common Tern,4
+finetuned_resnet18,Black Tern,30,10,16,0.333333,0.625000,0.434783,Gray Kingbird,3
+finetuned_resnet18,Caspian Tern,30,15,30,0.500000,0.500000,0.500000,Elegant Tern,4
+finetuned_resnet18,Common Tern,30,3,16,0.100000,0.187500,0.130435,Artic Tern,10
+finetuned_resnet18,Elegant Tern,30,11,23,0.366667,0.478261,0.415094,Caspian Tern,9
+finetuned_resnet18,Forsters Tern,30,15,36,0.500000,0.416667,0.454545,Common Tern,6
+finetuned_resnet18,Least Tern,30,23,32,0.766667,0.718750,0.741935,Forsters Tern,4
+finetuned_resnet18,Green tailed Towhee,30,28,33,0.933333,0.848485,0.888889,Orange crowned Warbler,1
+finetuned_resnet18,Brown Thrasher,29,25,31,0.862069,0.806452,0.833333,Sage Thrasher,2
+finetuned_resnet18,Sage Thrasher,30,23,32,0.766667,0.718750,0.741935,Bewick Wren,2
+finetuned_resnet18,Black capped Vireo,21,20,23,0.952381,0.869565,0.909091,Blue Jay,1
+finetuned_resnet18,Blue headed Vireo,30,25,36,0.833333,0.694444,0.757576,Black capped Vireo,1
+finetuned_resnet18,Philadelphia Vireo,29,19,34,0.655172,0.558824,0.603175,Warbling Vireo,5
+finetuned_resnet18,Red eyed Vireo,30,23,39,0.766667,0.589744,0.666667,Swainson Warbler,2
+finetuned_resnet18,Warbling Vireo,30,14,26,0.466667,0.538462,0.500000,Red eyed Vireo,5
+finetuned_resnet18,White eyed Vireo,30,19,24,0.633333,0.791667,0.703704,Red eyed Vireo,3
+finetuned_resnet18,Yellow throated Vireo,29,16,24,0.551724,0.666667,0.603774,Pine Warbler,2
+finetuned_resnet18,Bay breasted Warbler,30,28,34,0.933333,0.823529,0.875000,Tennessee Warbler,1
+finetuned_resnet18,Black and white Warbler,30,28,31,0.933333,0.903226,0.918033,Brown Creeper,1
+finetuned_resnet18,Black throated Blue Warbler,29,27,33,0.931034,0.818182,0.870968,Least Flycatcher,1
+finetuned_resnet18,Blue winged Warbler,30,24,41,0.800000,0.585366,0.676056,American Goldfinch,1
+finetuned_resnet18,Canada Warbler,30,21,25,0.700000,0.840000,0.763636,Magnolia Warbler,2
+finetuned_resnet18,Cape May Warbler,30,23,24,0.766667,0.958333,0.851852,Magnolia Warbler,3
+finetuned_resnet18,Cerulean Warbler,30,28,33,0.933333,0.848485,0.888889,Black throated Blue Warbler,1
+finetuned_resnet18,Chestnut sided Warbler,30,24,29,0.800000,0.827586,0.813559,Bay breasted Warbler,1
+finetuned_resnet18,Golden winged Warbler,29,25,30,0.862069,0.833333,0.847458,Blue winged Warbler,1
+finetuned_resnet18,Hooded Warbler,30,19,22,0.633333,0.863636,0.730769,Wilson Warbler,6
+finetuned_resnet18,Kentucky Warbler,29,23,31,0.793103,0.741935,0.766667,Blue winged Warbler,1
+finetuned_resnet18,Magnolia Warbler,29,27,34,0.931034,0.794118,0.857143,Common Yellowthroat,1
+finetuned_resnet18,Mourning Warbler,30,18,21,0.600000,0.857143,0.705882,Nashville Warbler,2
+finetuned_resnet18,Myrtle Warbler,30,20,21,0.666667,0.952381,0.784314,Cerulean Warbler,2
+finetuned_resnet18,Nashville Warbler,30,25,38,0.833333,0.657895,0.735294,Orange crowned Warbler,2
+finetuned_resnet18,Orange crowned Warbler,30,17,33,0.566667,0.515152,0.539683,Nashville Warbler,2
+finetuned_resnet18,Palm Warbler,30,22,31,0.733333,0.709677,0.721311,Black throated Sparrow,1
+finetuned_resnet18,Pine Warbler,30,24,40,0.800000,0.600000,0.685714,Yellow throated Vireo,3
+finetuned_resnet18,Prairie Warbler,30,28,30,0.933333,0.933333,0.933333,Blue winged Warbler,1
+finetuned_resnet18,Prothonotary Warbler,30,26,28,0.866667,0.928571,0.896552,Blue winged Warbler,3
+finetuned_resnet18,Swainson Warbler,26,18,36,0.692308,0.500000,0.580645,Acadian Flycatcher,1
+finetuned_resnet18,Tennessee Warbler,29,8,21,0.275862,0.380952,0.320000,Philadelphia Vireo,3
+finetuned_resnet18,Wilson Warbler,30,24,33,0.800000,0.727273,0.761905,Orange crowned Warbler,2
+finetuned_resnet18,Worm eating Warbler,29,21,29,0.724138,0.724138,0.724138,Swainson Warbler,4
+finetuned_resnet18,Yellow Warbler,30,25,27,0.833333,0.925926,0.877193,Wilson Warbler,3
+finetuned_resnet18,Northern Waterthrush,30,26,37,0.866667,0.702703,0.776119,Louisiana Waterthrush,2
+finetuned_resnet18,Louisiana Waterthrush,30,21,27,0.700000,0.777778,0.736842,Northern Waterthrush,8
+finetuned_resnet18,Bohemian Waxwing,30,24,26,0.800000,0.923077,0.857143,Cedar Waxwing,2
+finetuned_resnet18,Cedar Waxwing,30,28,33,0.933333,0.848485,0.888889,Bohemian Waxwing,1
+finetuned_resnet18,American Three toed Woodpecker,20,16,18,0.800000,0.888889,0.842105,Red cockaded Woodpecker,2
+finetuned_resnet18,Pileated Woodpecker,30,29,30,0.966667,0.966667,0.966667,Scarlet Tanager,1
+finetuned_resnet18,Red bellied Woodpecker,30,28,32,0.933333,0.875000,0.903226,Red cockaded Woodpecker,1
+finetuned_resnet18,Red cockaded Woodpecker,29,27,31,0.931034,0.870968,0.900000,Downy Woodpecker,1
+finetuned_resnet18,Red headed Woodpecker,30,24,25,0.800000,0.960000,0.872727,Red bellied Woodpecker,3
+finetuned_resnet18,Downy Woodpecker,30,28,29,0.933333,0.965517,0.949153,American Three toed Woodpecker,1
+finetuned_resnet18,Bewick Wren,30,18,32,0.600000,0.562500,0.580645,House Wren,3
+finetuned_resnet18,Cactus Wren,30,22,28,0.733333,0.785714,0.758621,Nighthawk,3
+finetuned_resnet18,Carolina Wren,30,22,29,0.733333,0.758621,0.745763,House Wren,3
+finetuned_resnet18,House Wren,30,23,39,0.766667,0.589744,0.666667,Winter Wren,3
+finetuned_resnet18,Marsh Wren,30,21,34,0.700000,0.617647,0.656250,Bewick Wren,2
+finetuned_resnet18,Rock Wren,30,25,33,0.833333,0.757576,0.793651,Bewick Wren,1
+finetuned_resnet18,Winter Wren,30,21,27,0.700000,0.777778,0.736842,House Wren,4
+finetuned_resnet18,Common Yellowthroat,30,27,31,0.900000,0.870968,0.885246,Blue winged Warbler,1

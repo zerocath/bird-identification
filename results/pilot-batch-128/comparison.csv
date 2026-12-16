@@ -1,0 +1,4 @@
+model,test_images,top1_accuracy,top3_accuracy,macro_f1
+small_cnn,5789,0.071860,0.160822,0.060002
+frozen_resnet18,5789,0.522370,0.734669,0.513253
+finetuned_resnet18,5789,0.728278,0.878563,0.727802

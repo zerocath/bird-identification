@@ -1,0 +1,22 @@
+{
+  "command": "train",
+  "data_dir": "/content/bird_project/CUB_200_2011",
+  "output_dir": "/content/drive/MyDrive/bird_project/runs/pilot-batch-128",
+  "num_classes": 200,
+  "class_ids": null,
+  "validation_fraction": 0.2,
+  "seed": 42,
+  "image_size": 224,
+  "batch_size": 128,
+  "workers": 2,
+  "cnn_epochs": 25,
+  "frozen_epochs": 5,
+  "finetune_epochs": 25,
+  "baseline_lr": 0.001,
+  "finetune_lr": 0.0001,
+  "no_amp": false,
+  "resnet_weights": null,
+  "device": "cuda",
+  "amp": true,
+  "torch_version": "2.14.1+cu130"
+}
