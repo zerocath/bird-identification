@@ -1,0 +1,19 @@
+{
+  "image": "sample-bird.jpg",
+  "status": "matched",
+  "confidence_threshold": 0.5723311305046082,
+  "matches": [
+    {
+      "species": "Cardinal",
+      "score": 0.8787281513214111
+    },
+    {
+      "species": "Vermilion Flycatcher",
+      "score": 0.08696335554122925
+    },
+    {
+      "species": "Pine Grosbeak",
+      "score": 0.020291768014431
+    }
+  ]
+}

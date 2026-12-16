@@ -55,7 +55,7 @@ python demo/demo.py --image path/to/photo.jpg --output results/my_photo.json
 
 ## Trained model
 
-The fine-tuned checkpoint stores the PyTorch state dictionary, the 200 species labels, the input size, and the confidence threshold. Use [finetuned_resnet18.pt](checkpoints/finetuned_resnet18.pt) from the project workspace. The original Colab output path for the same file is `My Drive/bird_project/runs/pilot-batch-128/finetuned_resnet18/checkpoint.pt`. A public download link is pending access to the file-sharing account.
+The fine-tuned checkpoint stores the PyTorch state dictionary, the 200 species labels, the input size, and the confidence threshold, download [checkpoint](https://drive.google.com/file/d/1sk-Th9xaKExLOFFjoYVZtiSqURAe3kZA/view?usp=drive_link) and place the files under [checkpoints directory](checkpoints/), then use [finetuned_resnet18.pt](https://drive.google.com/file/d/1sk-Th9xaKExLOFFjoYVZtiSqURAe3kZA/view?usp=drive_link) from the project workspace.
 
 The file is 45,197,323 bytes. To check a copy on macOS or Linux:
 
@@ -113,4 +113,3 @@ The original run includes its [configuration](results/pilot-batch-128/config.jso
 - CUB-200-2011 was created by Catherine Wah, Steve Branson, Peter Welinder, Pietro Perona, and Serge Belongie. [Caltech-UCSD Birds-200-2011 technical report](https://authors.library.caltech.edu/records/cvm3y-5hh21)
 - ResNet comes from Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun. The project uses TorchVision’s ResNet-18 implementation and ImageNet-1K V1 weights. [ResNet paper](https://arxiv.org/abs/1512.03385) and [TorchVision ResNet-18](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html)
 - The demo Northern Cardinal photo is by Marvinann Patterson / U.S. Fish and Wildlife Service and is in the public domain. [USFWS photo and license](https://www.fws.gov/media/northern-cardinal-male)
-- Checkpoint loading follows PyTorch’s state-dictionary workflow. [PyTorch saving and loading guide](https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html)
